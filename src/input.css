@@ -1,0 +1,171 @@
+@import "tailwindcss";
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-ExtraLight.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-Light.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-Regular.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-Medium.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-SemiBold.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Roboto";
+  src: url("../font/Roboto-Bold.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-ExtraLight.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 200;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-Light.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-Regular.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-Medium.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-Bold.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "Inter";
+  src: url("../font/Inter_18pt-ExtraBold.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+}
+@font-face {
+  font-family: "space";
+  src: url("../font/SpaceGrotesk-Light.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "space";
+  src: url("../font/SpaceGrotesk-Regular.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "space";
+  src: url("../font/SpaceGrotesk-Medium.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "space";
+  src: url("../font/SpaceGrotesk-SemiBold.ttf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "neo";
+  src: url("../font/Fontspring-DEMO-neogroteskpro-ultralight.otf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 300;
+}
+@font-face {
+  font-family: "neo";
+  src: url("../font/Fontspring-DEMO-neogroteskpro-light.otf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 400;
+}
+@font-face {
+  font-family: "neo";
+  src: url("../font/Fontspring-DEMO-neogroteskpro-black.otf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 500;
+}
+@font-face {
+  font-family: "neo";
+  src: url("../font/Fontspring-DEMO-neogroteskpro-regular.otf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 600;
+}
+@font-face {
+  font-family: "neo";
+  src: url("../font/Fontspring-DEMO-neogroteskpro-bold.otf");
+  font-style: normal;
+  font-display: swap;
+  font-weight: 700;
+}
+.fade-section {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.9s ease-in;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fade-section2 {
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 1s ease;
+}
+.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+.fade-section3 {
+  opacity: 0;
+  transform: translateY(30px);
+  transition: all 0.9s ease;
+}

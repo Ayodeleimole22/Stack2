@@ -1,0 +1,596 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="output.css" />
+    <title>Stack</title>
+  </head>
+  <body class="grid grid-cols-12 bg-gray-50">
+    <nav class="fixed top-0 left-0 w-full z-50 px-4 py-3">
+      <div
+        class="max-w-4xl mx-auto bg-white/90 backdrop-blur-md rounded-2xl flex items-center justify-between px-4 py-3 shadow-sm mt-2"
+      >
+        <!-- Logo -->
+        <div class="flex items-center gap-2">
+          <img src="./img/favicon-32x32.png" class="w-7 h-7" />
+          <span class="font-semibold text-lg">STACK</span>
+        </div>
+        <!-- Links -->
+        <section class="">
+          <ul class="hidden lg:flex gap-[4vw]">
+            <li><a href="">Resource</a></li>
+            <li><a href="">Pricing</a></li>
+            <li><a href="">Products</a></li>
+            <li><a href="">Developers</a></li>
+          </ul>
+          <ul
+            class="flex flex-col lg:flex-row lg:gap-[4vw] absolute lg:static lg:min-h-fit bg-white min-h-[50vh] w-full lg:w-auto left-0 mt-1 gap-10 lg:mt-0 off-screen-menu -top-[1200%] duration-300 rounded-2xl p-3 lg:hidden"
+          >
+            <li class="border-b border-b-gray-400 pb-4 mt-4">
+              <a href="#" class="ml-3.5">Resource</a>
+            </li>
+            <li class="border-b border-b-gray-400 pb-2">
+              <a href="#" class="ml-3.5">Pricing</a>
+            </li>
+            <li class="border-b border-b-gray-400 pb-2">
+              <a href="#" class="ml-3.5">Products</a>
+            </li>
+            <li class="border-b border-b-gray-400 pb-2">
+              <a href="#" class="ml-3.5">Developers</a>
+            </li>
+            <button class="bg-black text-white py-2 px-4 rounded-xl">
+              Open Account
+            </button>
+          </ul>
+        </section>
+        <!-- Right side -->
+        <div class="flex items-center gap-4 lg:hidden">
+          <!-- Language -->
+          <section class="bg-gray-400/70 rounded-md">
+            <button class="px-3 py-1 rounded-lg text-sm font-medium">EN</button>
+          </section>
+
+          <!-- Hamburger -->
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-list w-9 h-9 lg:hidden"
+            viewBox="0 0 16 16"
+            id="menuBar"
+            name="menu"
+            onclick="onToggleMenu(this)"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M2.5 12a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5m0-4a.5.5 0 0 1 .5-.5h10a.5.5 0 0 1 0 1H3a.5.5 0 0 1-.5-.5"
+            />
+          </svg>
+        </div>
+        <!-- Cta Desktop -->
+        <section class="hidden lg:block">
+          <button class="bg-black text-white py-2 px-4 rounded-xl">
+            Open Account
+          </button>
+        </section>
+      </div>
+    </nav>
+    <!-- Hero section -->
+    <main class="col-span-12">
+      <section
+        class="bg-cover bg-right w-full h-[150%] md:h-[165%]"
+        style="
+          background-image:
+            linear-gradient(#00000065, #00000065), url(./img/IMG_4756.JPG);
+        "
+      >
+        <section class="relative top-46">
+          <h1
+            class="text-5xl text-center text-white font-[space] font-medium w-full md:text-[52px]"
+          >
+            <!--Desktop version-->
+            <span class="relative hidden md:inline-block top-10"
+              >No delays.
+              <span
+                class="absolute w-full h-1.5 bg-cyan-400 left-0 bottom-[39%] slide-in-effect"
+              ></span>
+            </span>
+            <span class="relative hidden md:inline-block top-10 mr-4"
+              >No Stress.
+              <span
+                class="absolute w-full h-1.5 bg-cyan-400 left-0 bottom-[39%] slide-in-effect"
+              ></span>
+            </span>
+            <span class="relative md:hidden"
+              >No Delays.
+              <span
+                class="absolute w-full h-1.5 bg-cyan-400 left-0 bottom-[39%] slide-in-effect"
+              ></span>
+            </span>
+            <br />
+            <span class="relative md:hidden"
+              >No Stress.
+              <span
+                class="absolute w-full h-1.5 bg-cyan-400 left-0 bottom-[39%]"
+              ></span>
+            </span>
+            <br />
+            <span class="md:top-1 relative"> Just Better </span>
+            <br class="md:hidden" />
+            <span class="md:top-1 relative">Money.</span>
+          </h1>
+          <section class="flex justify-center mt-6 md:mt-16">
+            <button
+              class="py-1.5 px-2 bg-cyan-400 rounded-md font-[neo] md:py-2.5 md:px-3 md:text-[18px]"
+            >
+              Download the app.
+            </button>
+          </section>
+          <section
+            class="mt-28 flex w-[80%] justify-self-center md:w-[38%] md:justify-self-start md:ml-4 md:relative top-30 md:text-[18px] lg:mt-38"
+          >
+            <p class="mb-8 font-[neo] text-white text-center">
+              From everday spending,to planning for your future with savings and
+              investments,Stack helps you get more for your money.
+            </p>
+          </section>
+        </section>
+      </section>
+    </main>
+    <section class="col-span-12 mt-78 md:mt-104 mb-34">
+      <section class="flex justify-self-center mb-4">
+        <img src="./img/IMG_4737-removebg-preview.png" alt="" class="size-39" />
+      </section>
+      <section
+        class="flex justify-self-center w-[88%] mb-6 md:w-[60%] lg:w-[60%]"
+      >
+        <p class="font-[space] text-2xl font-medium text-center lg:text-3xl">
+          Stack is more than just a banking app,it is your everday tool to
+          manange your finances,invest smarter in just a few taps. An app that
+          finally works for you.
+        </p>
+      </section>
+      <section class="flex justify-self-center mb-">
+        <button
+          class="py-1.5 px-2 bg-cyan-400 rounded-md font-[neo] font-light md:text-[18px] md:py-2.5 md:px-3 xl:px-4 xl:py-3.5"
+        >
+          Create an Account
+        </button>
+      </section>
+    </section>
+    <section
+      class="bg-neutral-900 text-white col-span-12 mb-34 w-[95%] grid place-self-center rounded-xl p-8 pb-16"
+    >
+      <p class="text-center font-[neo] uppercase mb-8 font-light">
+        A new kind of finance
+      </p>
+      <section class="flex justify-self-center mb-4">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="16"
+          height="16"
+          fill="currentColor"
+          class="bi bi-percent size-18 fill-mist-300"
+          viewBox="0 0 16 16"
+        >
+          <path
+            d="M13.442 2.558a.625.625 0 0 1 0 .884l-10 10a.625.625 0 1 1-.884-.884l10-10a.625.625 0 0 1 .884 0M4.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m7 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"
+          />
+        </svg>
+      </section>
+      <section
+        class="w-[85%] flex justify-self-center md:w-full md:flex md:justify-center"
+      >
+        <h3
+          class="text-center text-3xl mb-8 font-[space] font-medium md:text-center md:text-[34px]"
+        >
+          Earn Up to 10% Cashback,Tax-Optimzied
+        </h3>
+      </section>
+      <section class="flex justify-self-center w-[90%] lg:w-[60%]">
+        <p class="text-center font-[neo] font-light md:text-[18px]">
+          Investments on stack earning account held for over a year can be tax
+          free in Nigeria,while other countries may treat them as long capital
+          gain
+        </p>
+      </section>
+    </section>
+    <section class="col-span-12 mb-4 ml-8 lg:mt-8">
+      <!-- Feautre -->
+      <section
+        class="w-[75%] fade-section opacity-0 transition-all duration-300 md:w-[45%] lg:w-[35%]"
+      >
+        <h3
+          class="font-[space] text-4xl font-semibold leading-13 mb-2 md:text-[40px]"
+        >
+          Like a Normal Bank,But Better.
+        </h3>
+      </section>
+    </section>
+    <section
+      class="col-span-12 mb-16 grid grid-cols-1 gap-4 md:grid-cols-2 lg:grid-cols-4"
+    >
+      <section
+        class="ml-4 md:ml-6 p-2 border-b border-gray-300 w-[90%] md:w-[99%] lg:border-none md:mb-4 lg:mb-6"
+      >
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-graph-up-arrow size-6"
+            viewBox="0 0 16 16"
+          >
+            <path
+              fill-rule="evenodd"
+              d="M0 0h1v15h15v1H0zm10 3.5a.5.5 0 0 1 .5-.5h4a.5.5 0 0 1 .5.5v4a.5.5 0 0 1-1 0V4.9l-3.613 4.417a.5.5 0 0 1-.74.037L7.06 6.767l-3.656 5.027a.5.5 0 0 1-.808-.588l4-5.5a.5.5 0 0 1 .758-.06l2.609 2.61L13.445 4H10.5a.5.5 0 0 1-.5-.5"
+            />
+          </svg>
+        </section>
+        <section class="w-[45%] mb-4 fade-section2 md:w-[99%] lg:w-[67%]">
+          <p class="font-[space] text-2xl font-medium md:text-[28px]">
+            Save and earn up to 6%
+          </p>
+        </section>
+        <section class="w-[54%] mb-2 fade-section2 md:w-[99%] lg:w-[89%]">
+          <p class="font-[space] md:text-[18px]">
+            Your savings grows with stack savings account.
+          </p>
+        </section>
+      </section>
+      <section class="ml-4 p-2 border-b border-gray-300 w-[90%] lg:border-none">
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            id="Layer_1"
+            class="size-6"
+            data-name="Layer 1"
+            viewBox="0 0 24 24"
+            width="512"
+            height="512"
+          >
+            <path
+              d="M12,16c-2.206,0-4-1.794-4-4s1.794-4,4-4,4,1.794,4,4-1.794,4-4,4Zm0-7c-1.654,0-3,1.346-3,3s1.346,3,3,3,3-1.346,3-3-1.346-3-3-3Zm-7-2c-.552,0-1,.448-1,1s.448,1,1,1,1-.448,1-1-.448-1-1-1Zm13,3c0,.552,.448,1,1,1s1-.448,1-1-.448-1-1-1-1,.448-1,1Zm-13,3c-.552,0-1,.448-1,1s.448,1,1,1,1-.448,1-1-.448-1-1-1Zm13,3c0,.552,.448,1,1,1s1-.448,1-1-.448-1-1-1-1,.448-1,1Zm-.772,5c-1.635,0-3.527-.517-5.358-1.018-1.767-.483-3.594-.982-5.095-.982-2.996,0-6.042,1.328-6.073,1.341l-.702,.309V6.802c0-.974,.534-1.855,1.394-2.299,1.331-.686,3.344-1.503,5.381-1.503,1.646,0,3.277,.521,4.855,1.023,1.575,.502,3.062,.977,4.552,.977,1.622,0,2.891-.376,3.91-.679,.242-.072,.468-.139,.676-.194,.773-.204,1.582-.042,2.218,.448,.645,.496,1.015,1.247,1.015,2.061v12.765l-.294,.133c-.132,.06-3.271,1.466-6.479,1.466Zm-10.453-3c1.635,0,3.528,.518,5.359,1.018,1.767,.483,3.593,.982,5.094,.982,2.447,0,4.937-.915,5.772-1.253V6.636c0-.5-.228-.963-.624-1.268-.39-.299-.882-.398-1.353-.274-.199,.053-.415,.117-.647,.186-1.024,.304-2.427,.72-4.194,.72-1.646,0-3.278-.521-4.856-1.024-1.574-.502-3.061-.976-4.551-.976-1.836,0-3.69,.757-4.922,1.392-.525,.271-.852,.812-.852,1.41v12.345c1.124-.416,3.432-1.147,5.774-1.147Z"
+            />
+          </svg>
+        </section>
+        <section class="w-[45%] mb-4 fade-section2 md:w-[99%] lg:w-[55%]">
+          <p class="font-[space] text-2xl font-medium md:text-[28px]">
+            Get Smart reports
+          </p>
+        </section>
+        <section class="w-[54%] mb-2 fade-section2 md:w-[99%]">
+          <p class="font-[space] md:text-[18px]">
+            Know where your money goes with stack.
+          </p>
+        </section>
+      </section>
+      <section
+        class="ml-4 p-2 border-b border-gray-300 w-[90%] lg:border-none lg:border-l-2"
+      >
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            id="Layer_1"
+            data-name="Layer 1"
+            viewBox="0 0 24 24"
+            class="size-6"
+          >
+            <path
+              d="M20,14.997c.552,0,1,.448,1,1s-.448,1-1,1-1-.448-1-1,.448-1,1-1Zm-.52-6.004c.384,0,.769-.146,1.061-.438l3.183-3.182-.707-.707-3.017,3.016V0h-1V7.721l-3.055-3.055-.707,.707,3.182,3.182c.292,.292,.677,.438,1.061,.438Zm4.447-.996l-.927,.927v14.073H3c-1.103,0-2-.897-2-2V8.484c.419,.317,.935,.513,1.5,.513h13.534l-1-1H2.5c-.827,0-1.5-.673-1.5-1.5s.673-1.5,1.5-1.5H13v-1H2.5C1.292,3.997,.283,4.857,.051,5.997h-.051v15c0,1.654,1.346,3,3,3H24V7.997h-.073Z"
+            />
+          </svg>
+        </section>
+        <section class="w-[45%] mb-4 md:w-[99%]">
+          <p
+            class="font-[space] text-2xl font-medium fade-section2 md:text-[28px]"
+          >
+            Create and plan budgets
+          </p>
+        </section>
+        <section class="w-[54%] mb-2 md:w-[99%]">
+          <p class="font-[space] fade-section2 md:text-[18px]">
+            Each of your budgets are styled to your needs.
+          </p>
+        </section>
+      </section>
+      <section class="ml-4 p-2 border-b border-gray-300 w-[90%] lg:border-none">
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="16"
+            height="16"
+            fill="currentColor"
+            class="bi bi-percent size-6"
+            viewBox="0 0 16 16"
+          >
+            <path
+              d="M13.442 2.558a.625.625 0 0 1 0 .884l-10 10a.625.625 0 1 1-.884-.884l10-10a.625.625 0 0 1 .884 0M4.5 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5m7 6a1.5 1.5 0 1 1 0-3 1.5 1.5 0 0 1 0 3m0 1a2.5 2.5 0 1 0 0-5 2.5 2.5 0 0 0 0 5"
+            />
+          </svg>
+        </section>
+        <section class="w-[45%] mb-4 fade-section2 md:w-[99%]">
+          <p class="font-[space] text-2xl font-medium md:text-[28px]">
+            Near instant global transfers
+          </p>
+        </section>
+        <section class="w-[50%] mb-2 fade-section2 md:w-[99%]">
+          <p class="font-[space] md:text-[18px]">
+            Transfer EUR or USD anywhere,anytime.
+          </p>
+        </section>
+      </section>
+    </section>
+    <!-- Review -->
+    <section class="col-span-12 mb-24 ml-8 relative"></section>
+    <section class="col-span-12 mb-24">
+      <section
+        class="bg-cyan-400 w-[90%] grid place-self-center rounded-xl h-90 lg:w-[95%]"
+      >
+        <section class="flex justify-self-center mt-20 flex-col items-center">
+          <h3
+            class="font-[space] text-center text-3xl font-medium mb-4 md:text-[34px] lg:text-[38px]"
+          >
+            Share Stack,<br />
+            Build Savings
+          </h3>
+          <section class="w-[80%] flex justify-self-center mb-4 md:w-[60%]">
+            <p class="font-[space] text-center md:text-[18px] lg:text-[22px]">
+              Invite your friends to join stack and build thier savings when
+              they join
+            </p>
+          </section>
+          <section>
+            <button
+              class="bg-white font-[neo] py-1.5 px-2 rounded-md md:text-[18px] md:py-2.5"
+            >
+              Open Account
+            </button>
+          </section>
+        </section>
+      </section>
+    </section>
+    <!-- Security -->
+    <section class="col-span-12 mb-6 lg:mb-12">
+      <section class="ml-8">
+        <h3
+          class="font-[space] text-4xl font-semibold leading-13 fade-section2"
+        >
+          Secured Data,<br />256-bit Encrypted.
+        </h3>
+      </section>
+    </section>
+    <!-- Security hero -->
+    <section
+      class="col-span-12 w-[90%] grid place-self-center mb-8 lg:col-span-6 md:w-[96%] md:col-span-12 md:flex md:justify-self-center lg:ml-6"
+    >
+      <img src="./img/IMG_4792.JPG" alt="" class="w-190 rounded-xl h-auto" />
+    </section>
+    <section
+      class="col-span-12 grid grid-cols-1 gap-4 mb-26 lg:col-span-6 md:col-span-12 fade-section2 lg:ml-12 lg:mb-12"
+    >
+      <section
+        class="ml-4 p-2 border-b border-gray-300 w-[90%] md:flex items-start gap-x-4 md:mt-1"
+      >
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 640 640"
+            class="size-6"
+          >
+            <path
+              d="M256 160L256 224L384 224L384 160C384 124.7 355.3 96 320 96C284.7 96 256 124.7 256 160zM192 224L192 160C192 89.3 249.3 32 320 32C390.7 32 448 89.3 448 160L448 224C483.3 224 512 252.7 512 288L512 512C512 547.3 483.3 576 448 576L192 576C156.7 576 128 547.3 128 512L128 288C128 252.7 156.7 224 192 224z"
+            />
+          </svg>
+        </section>
+        <section>
+          <section class="w-[49%] mb-4 md:w-full">
+            <p class="font-[space] text-2xl font-medium fade-section2">
+              Secure multiple-device access
+            </p>
+          </section>
+          <section class="w-[54%] mb-2 md:w-full">
+            <p class="font-[space] fade-section2">
+              Access your account across your many devices.
+            </p>
+          </section>
+        </section>
+      </section>
+      <section
+        class="ml-4 p-2 border-b border-gray-300 w-[90%] md:flex items-start gap-x-4 md:mt-1"
+      >
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 640 640"
+            class="size-6"
+          >
+            <path
+              d="M256 160L256 224L384 224L384 160C384 124.7 355.3 96 320 96C284.7 96 256 124.7 256 160zM192 224L192 160C192 89.3 249.3 32 320 32C390.7 32 448 89.3 448 160L448 224C483.3 224 512 252.7 512 288L512 512C512 547.3 483.3 576 448 576L192 576C156.7 576 128 547.3 128 512L128 288C128 252.7 156.7 224 192 224z"
+            />
+          </svg>
+        </section>
+        <section>
+          <section class="w-[49%] mb-4 md:w-full">
+            <p class="font-[space] text-2xl font-medium">Passkey Login</p>
+          </section>
+          <section class="w-[70%] mb-2 md:w-full">
+            <p class="font-[space]">
+              Log in with Face ID or biometrics.Its a way more secure form of
+              security.
+            </p>
+          </section>
+        </section>
+      </section>
+      <section
+        class="ml-4 p-2 border-b border-gray-300 w-[90%] md:flex items-start gap-x-4 md:mt-1"
+      >
+        <section class="bg-gray-300 inline-block rounded-md p-1.5 mb-2">
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            viewBox="0 0 640 640"
+            class="size-6"
+          >
+            <path
+              d="M256 160L256 224L384 224L384 160C384 124.7 355.3 96 320 96C284.7 96 256 124.7 256 160zM192 224L192 160C192 89.3 249.3 32 320 32C390.7 32 448 89.3 448 160L448 224C483.3 224 512 252.7 512 288L512 512C512 547.3 483.3 576 448 576L192 576C156.7 576 128 547.3 128 512L128 288C128 252.7 156.7 224 192 224z"
+            />
+          </svg>
+        </section>
+        <section>
+          <section class="w-[49%] mb-4 md:w-full">
+            <p class="font-[space] text-2xl font-medium">Social recovery</p>
+          </section>
+          <section class="w-[90%] mb-2 md:w-full">
+            <p class="font-[space]">
+              Lost your phone? Regain access through email or trusted
+              contacts.No panic,no stress.
+            </p>
+          </section>
+        </section>
+      </section>
+    </section>
+    <section
+      class="bg-neutral-900 text-white col-span-12 mb-24 w-[90%] grid place-self-center rounded-xl p-8 pb-6 mt-40 lg:grid-cols-2 place-items-center"
+    >
+      <section class="lg:w-[80%]">
+        <h3 class="text-3xl font-[space] mb-4 lg:text-[40px]">
+          Caculate Your Savings with stack
+        </h3>
+        <section class="w-[90%]">
+          <p class="font-[space] font-light text-[16px] mb-6 lg:text-[18px]">
+            Enter your starting amount,monthly expenses,time frame to see your
+            caculated savings.
+          </p>
+        </section>
+        <section>
+          <button
+            class="font-[neo] py-1.5 px-2 rounded-md bg-cyan-400 inline text-black"
+          >
+            Try the Savings Caculator
+          </button>
+        </section>
+      </section>
+      <section>
+        <img
+          src="./img/dae490f4-f42a-44a3-9e83-69337ede4a05-removebg-preview.png"
+          alt=""
+        />
+      </section>
+    </section>
+    <!-- Final cta -->
+    <section class="col-span-12 mb-24">
+      <section
+        class="w-[96%] flex justify-self-center lg:w-full justify-center"
+      >
+        <h3 class="text-center font-[space] text-3xl mb-2">
+          Why Choose STACK?<br />
+          Take Control of your finances.
+        </h3>
+      </section>
+      <section class="w-[76%] flex justify-self-center justify-center">
+        <p class="text-center font-[space] mb-4">
+          Join millions of students who use and trust stack to save and plan
+          budgets.
+        </p>
+      </section>
+      <section class="flex justify-self-center">
+        <button
+          class="font-[neo] py-1.5 px-2 rounded-md bg-cyan-400 inline text-black"
+        >
+          Download the app
+        </button>
+      </section>
+    </section>
+    <!-- Footer -->
+    <footer class="mb-12 col-span-12">
+      <section
+        class="col-span-12 relative flex justify-self-center w-full flex-col gap-8"
+      >
+        <section
+          class="col-span-12 flex justify-between items-center border-b border-b-gray-300 pb-4 w-[95%] ml-4"
+          id="dropDown"
+        >
+          <p class="font-[neo]">Account</p>
+          <section class="ml-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-caret-down-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"
+              />
+            </svg>
+          </section>
+        </section>
+        <section
+          class="col-span-12 flex justify-between items-center border-b border-b-gray-300 pb-4 w-[95%] ml-4"
+          id="dropDown"
+        >
+          <p class="font-[neo]">Why Stack</p>
+          <section class="ml-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-caret-down-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"
+              />
+            </svg>
+          </section>
+        </section>
+        <section
+          class="col-span-12 flex justify-between items-center border-b border-b-gray-300 pb-4 w-[95%] ml-4"
+          id="dropDown"
+        >
+          <p class="font-[neo]">Get Started</p>
+          <section class="ml-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-caret-down-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"
+              />
+            </svg>
+          </section>
+        </section>
+        <section
+          class="col-span-12 flex justify-between items-center border-b border-b-gray-300 pb-4 w-[95%] ml-4"
+          id="dropDown"
+        >
+          <p class="font-[neo]">Community</p>
+          <section class="ml-4">
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="16"
+              height="16"
+              fill="currentColor"
+              class="bi bi-caret-down-fill"
+              viewBox="0 0 16 16"
+            >
+              <path
+                d="M7.247 11.14 2.451 5.658C1.885 5.013 2.345 4 3.204 4h9.592a1 1 0 0 1 .753 1.659l-4.796 5.48a1 1 0 0 1-1.506 0z"
+              />
+            </svg>
+          </section>
+        </section>
+      </section>
+    </footer>
+  </body>
+  <script src="./index.js"></script>
+</html>
